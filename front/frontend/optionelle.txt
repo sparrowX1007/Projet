@@ -1,0 +1,4 @@
+/*<div class="flex items-center gap-2 mt-7">
+            <input type="checkbox" id="avecNumero" class="w-5 h-5 cursor-pointer accent-red-600">
+            <label for="avecNumero" class="font-semibold cursor-pointer">Avec numéro CR</label>
+          </div>*/

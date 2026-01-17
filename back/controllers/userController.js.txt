@@ -1,0 +1,24 @@
+// import User from "../models/User.js";
+// import bcrypt from "bcryptjs";
+
+// export const updateProfile = async(req, res)=>{
+//     try{
+//         const userId = req.user.id;
+//         const {email, currentPassword, newPassword}= req.body;
+//         const user = await User.findById(userId);  
+//         if(!user) return res.status(404).json({message: "Utilisateur introuvable"});
+
+//         const isMatch = await user.comparePassword(currentPassword);
+//         if(!isMatch) return res.status(400).json({message:"Mot de passe actuel incorrect"});
+//         if(email) user.email = email;
+
+//         if(newPassword) user.password = newPassword;
+
+//         await user.save();
+
+//         res.json({message: "Profile mis à jour avec succès"});
+//     }catch(error){
+//         res.status(500).json({message: "Erreur serveur"});
+//     }
+
+// };
